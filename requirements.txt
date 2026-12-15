@@ -1,0 +1,5 @@
+flask>=3.0
+numpy>=1.22
+pandas>=1.5          # optional: much faster ASCII (XYZ/TXT/CSV/PTS) reading
+laspy[lazrs]>=2.4    # LAS and LAZ
+pye57>=0.4           # E57
